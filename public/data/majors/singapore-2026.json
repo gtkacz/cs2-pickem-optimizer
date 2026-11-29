@@ -938,6 +938,60 @@
             "parivision"
           ],
           "winnerId": "parivision"
+        },
+        {
+          "id": "match-25",
+          "round": 4,
+          "teamIds": [
+            "1win",
+            "nemiga"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-26",
+          "round": 4,
+          "teamIds": [
+            "liquid",
+            "mibr"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-27",
+          "round": 4,
+          "teamIds": [
+            "astralis",
+            "the-mongolz"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-28",
+          "round": 4,
+          "teamIds": [
+            "flyquest",
+            "eternal-fire"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-29",
+          "round": 4,
+          "teamIds": [
+            "ninjas-in-pyjamas",
+            "natus-vincere"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-30",
+          "round": 4,
+          "teamIds": [
+            "100-thieves",
+            "parivision"
+          ],
+          "winnerId": null
         }
       ]
     },
