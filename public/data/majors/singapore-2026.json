@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "singapore-2026",
-  "revision": "4",
+  "revision": "5",
   "teams": [
     {
       "id": "parivision",
@@ -874,7 +874,7 @@
             "fut",
             "astralis"
           ],
-          "winnerId": null
+          "winnerId": "fut"
         },
         {
           "id": "match-18",
@@ -883,7 +883,7 @@
             "g2",
             "1win"
           ],
-          "winnerId": null
+          "winnerId": "g2"
         },
         {
           "id": "match-19",
@@ -892,7 +892,7 @@
             "ninjas-in-pyjamas",
             "mibr"
           ],
-          "winnerId": null
+          "winnerId": "ninjas-in-pyjamas"
         },
         {
           "id": "match-20",
@@ -901,7 +901,7 @@
             "100-thieves",
             "nemiga"
           ],
-          "winnerId": null
+          "winnerId": "nemiga"
         },
         {
           "id": "match-21",
@@ -910,7 +910,7 @@
             "natus-vincere",
             "liquid"
           ],
-          "winnerId": null
+          "winnerId": "natus-vincere"
         },
         {
           "id": "match-22",
@@ -919,7 +919,7 @@
             "the-mongolz",
             "flyquest"
           ],
-          "winnerId": null
+          "winnerId": "the-mongolz"
         },
         {
           "id": "match-23",
@@ -928,7 +928,7 @@
             "eternal-fire",
             "lynn-vision"
           ],
-          "winnerId": null
+          "winnerId": "eternal-fire"
         },
         {
           "id": "match-24",
@@ -937,7 +937,7 @@
             "imperial",
             "parivision"
           ],
-          "winnerId": null
+          "winnerId": "parivision"
         }
       ]
     },
