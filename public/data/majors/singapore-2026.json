@@ -1262,7 +1262,7 @@
             "furia",
             "natus-vincere"
           ],
-          "winnerId": null
+          "winnerId": "furia"
         },
         {
           "id": "match-13",
@@ -1289,7 +1289,7 @@
             "vitality",
             "astralis"
           ],
-          "winnerId": null
+          "winnerId": "vitality"
         },
         {
           "id": "match-16",
@@ -1298,7 +1298,7 @@
             "aurora",
             "ninjas-in-pyjamas"
           ],
-          "winnerId": null
+          "winnerId": "ninjas-in-pyjamas"
         }
       ]
     }
