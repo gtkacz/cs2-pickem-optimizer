@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "singapore-2026",
-  "revision": "5",
+  "revision": "6",
   "teams": [
     {
       "id": "parivision",
@@ -946,7 +946,7 @@
             "1win",
             "nemiga"
           ],
-          "winnerId": null
+          "winnerId": "1win"
         },
         {
           "id": "match-26",
@@ -955,7 +955,7 @@
             "liquid",
             "mibr"
           ],
-          "winnerId": null
+          "winnerId": "mibr"
         },
         {
           "id": "match-27",
@@ -964,7 +964,7 @@
             "astralis",
             "the-mongolz"
           ],
-          "winnerId": null
+          "winnerId": "astralis"
         },
         {
           "id": "match-28",
@@ -973,7 +973,7 @@
             "flyquest",
             "eternal-fire"
           ],
-          "winnerId": null
+          "winnerId": "flyquest"
         },
         {
           "id": "match-29",
@@ -982,7 +982,7 @@
             "ninjas-in-pyjamas",
             "natus-vincere"
           ],
-          "winnerId": null
+          "winnerId": "ninjas-in-pyjamas"
         },
         {
           "id": "match-30",
@@ -991,7 +991,34 @@
             "100-thieves",
             "parivision"
           ],
-          "winnerId": null
+          "winnerId": "100-thieves"
+        },
+        {
+          "id": "match-31",
+          "round": 5,
+          "teamIds": [
+            "the-mongolz",
+            "natus-vincere"
+          ],
+          "winnerId": "natus-vincere"
+        },
+        {
+          "id": "match-32",
+          "round": 5,
+          "teamIds": [
+            "100-thieves",
+            "flyquest"
+          ],
+          "winnerId": "100-thieves"
+        },
+        {
+          "id": "match-33",
+          "round": 5,
+          "teamIds": [
+            "nemiga",
+            "mibr"
+          ],
+          "winnerId": "nemiga"
         }
       ]
     },
@@ -1018,35 +1045,35 @@
           "seed": 2,
           "source": {
             "type": "direct",
-            "teamId": "furia"
+            "teamId": "vitality"
           }
         },
         {
           "seed": 3,
           "source": {
             "type": "direct",
-            "teamId": "vitality"
+            "teamId": "furia"
           }
         },
         {
           "seed": 4,
           "source": {
             "type": "direct",
-            "teamId": "spirit"
+            "teamId": "aurora"
           }
         },
         {
           "seed": 5,
           "source": {
             "type": "direct",
-            "teamId": "betboom"
+            "teamId": "spirit"
           }
         },
         {
           "seed": 6,
           "source": {
             "type": "direct",
-            "teamId": "aurora"
+            "teamId": "betboom"
           }
         },
         {
@@ -1068,64 +1095,218 @@
           "source": {
             "type": "qualifier",
             "position": 1
-          }
+          },
+          "officialTeamId": "fut"
         },
         {
           "seed": 10,
           "source": {
             "type": "qualifier",
             "position": 2
-          }
+          },
+          "officialTeamId": "g2"
         },
         {
           "seed": 11,
           "source": {
             "type": "qualifier",
             "position": 3
-          }
+          },
+          "officialTeamId": "ninjas-in-pyjamas"
         },
         {
           "seed": 12,
           "source": {
             "type": "qualifier",
             "position": 4
-          }
+          },
+          "officialTeamId": "1win"
         },
         {
           "seed": 13,
           "source": {
             "type": "qualifier",
             "position": 5
-          }
+          },
+          "officialTeamId": "astralis"
         },
         {
           "seed": 14,
           "source": {
             "type": "qualifier",
             "position": 6
-          }
+          },
+          "officialTeamId": "nemiga"
         },
         {
           "seed": 15,
           "source": {
             "type": "qualifier",
             "position": 7
-          }
+          },
+          "officialTeamId": "100-thieves"
         },
         {
           "seed": 16,
           "source": {
             "type": "qualifier",
             "position": 8
-          }
+          },
+          "officialTeamId": "natus-vincere"
         }
       ],
-      "matches": []
+      "matches": [
+        {
+          "id": "match-1",
+          "round": 1,
+          "teamIds": [
+            "mouz",
+            "fut"
+          ],
+          "winnerId": "fut"
+        },
+        {
+          "id": "match-2",
+          "round": 1,
+          "teamIds": [
+            "vitality",
+            "g2"
+          ],
+          "winnerId": "g2"
+        },
+        {
+          "id": "match-3",
+          "round": 1,
+          "teamIds": [
+            "furia",
+            "ninjas-in-pyjamas"
+          ],
+          "winnerId": "furia"
+        },
+        {
+          "id": "match-4",
+          "round": 1,
+          "teamIds": [
+            "aurora",
+            "1win"
+          ],
+          "winnerId": "1win"
+        },
+        {
+          "id": "match-5",
+          "round": 1,
+          "teamIds": [
+            "spirit",
+            "astralis"
+          ],
+          "winnerId": "spirit"
+        },
+        {
+          "id": "match-6",
+          "round": 1,
+          "teamIds": [
+            "betboom",
+            "nemiga"
+          ],
+          "winnerId": "nemiga"
+        },
+        {
+          "id": "match-7",
+          "round": 1,
+          "teamIds": [
+            "falcons",
+            "100-thieves"
+          ],
+          "winnerId": "falcons"
+        },
+        {
+          "id": "match-8",
+          "round": 1,
+          "teamIds": [
+            "legacy",
+            "natus-vincere"
+          ],
+          "winnerId": "natus-vincere"
+        },
+        {
+          "id": "match-9",
+          "round": 2,
+          "teamIds": [
+            "falcons",
+            "1win"
+          ],
+          "winnerId": "1win"
+        },
+        {
+          "id": "match-10",
+          "round": 2,
+          "teamIds": [
+            "fut",
+            "g2"
+          ],
+          "winnerId": "fut"
+        },
+        {
+          "id": "match-11",
+          "round": 2,
+          "teamIds": [
+            "spirit",
+            "nemiga"
+          ],
+          "winnerId": "spirit"
+        },
+        {
+          "id": "match-12",
+          "round": 2,
+          "teamIds": [
+            "furia",
+            "natus-vincere"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-13",
+          "round": 2,
+          "teamIds": [
+            "betboom",
+            "legacy"
+          ],
+          "winnerId": "legacy"
+        },
+        {
+          "id": "match-14",
+          "round": 2,
+          "teamIds": [
+            "mouz",
+            "100-thieves"
+          ],
+          "winnerId": "mouz"
+        },
+        {
+          "id": "match-15",
+          "round": 2,
+          "teamIds": [
+            "vitality",
+            "astralis"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-16",
+          "round": 2,
+          "teamIds": [
+            "aurora",
+            "ninjas-in-pyjamas"
+          ],
+          "winnerId": null
+        }
+      ]
     }
   ],
   "sources": [
     "User-provided screenshots of PGL Major Singapore 2026 teams, results, bracket, and fixtures",
     "Stage 1 seeds inferred from the official round 1-3 pairings; the exact Valve seed list was not available",
-    "Stage 2 direct-invite seeds inferred from the official round 1 pairings against the Stage 1 qualifier order"
+    "Stage 2 direct-invite seeds inferred from the official round 1 pairings against the Stage 1 qualifier order",
+    "Stage 3 direct-invite seeds inferred from the official round 1 pairings against the Stage 2 qualifier order"
   ]
 }
