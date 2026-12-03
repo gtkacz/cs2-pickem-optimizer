@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "singapore-2026",
-  "revision": "6",
+  "revision": "7",
   "teams": [
     {
       "id": "parivision",
@@ -1299,6 +1299,78 @@
             "ninjas-in-pyjamas"
           ],
           "winnerId": "ninjas-in-pyjamas"
+        },
+        {
+          "id": "match-17",
+          "round": 3,
+          "teamIds": [
+            "furia",
+            "1win"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-18",
+          "round": 3,
+          "teamIds": [
+            "fut",
+            "spirit"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-19",
+          "round": 3,
+          "teamIds": [
+            "g2",
+            "legacy"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-20",
+          "round": 3,
+          "teamIds": [
+            "natus-vincere",
+            "vitality"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-21",
+          "round": 3,
+          "teamIds": [
+            "mouz",
+            "nemiga"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-22",
+          "round": 3,
+          "teamIds": [
+            "falcons",
+            "ninjas-in-pyjamas"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-23",
+          "round": 3,
+          "teamIds": [
+            "aurora",
+            "100-thieves"
+          ],
+          "winnerId": null
+        },
+        {
+          "id": "match-24",
+          "round": 3,
+          "teamIds": [
+            "astralis",
+            "betboom"
+          ],
+          "winnerId": null
         }
       ]
     }
